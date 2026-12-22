@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Drift GP</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a141d;
+    color: #f6ead2;
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+  }
+  #game-wrap {
+    width: min(1280px, 98vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0e2233;
+    border: 3px solid #e8a33d;
+    border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  }
+  #controls {
+    width: min(1280px, 98vw);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #cfe3dd;
+    text-align: center;
+  }
+  #controls b {
+    color: #ffb84d;
+  }
+</style>
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game" width="1280" height="720" aria-label="Lantern Drift GP kart racing game"></canvas>
+  </div>
+  <div id="controls">
+    <span><b>Arrows / WASD</b> drive</span>
+    <span><b>Shift</b> drift (release for boost)</span>
+    <span><b>Space / E</b> use item</span>
+    <span><b>Enter</b> start / restart</span>
+    <span><b>P</b> pause</span>
+    <span><b>M</b> mute</span>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
