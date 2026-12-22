@@ -16,3 +16,5 @@ Loop: countdown, 3 laps against 7 named AI rivals with distinct skill and
 aggression, live position/lap/timer HUD, minimap, off-track slowdown, item
 pads that respawn, finish order and podium, Enter to race again. Procedural
 canvas art and WebAudio only; no assets, no network.
+
+Validated locally before submission.
